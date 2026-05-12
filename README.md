@@ -39,4 +39,4 @@ This project is licensed under the GPL-2.0+ License.
 
 ---
 
-*Developed with by [Payel Dev](https://antigravity.ai)*
+*Developed with by [Payel Dev]*
