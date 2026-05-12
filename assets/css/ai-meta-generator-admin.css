@@ -1,0 +1,99 @@
+/* Admin Styles for AI Meta Generator */
+
+.ai-meta-generator-metabox {
+    padding: 10px 0;
+}
+
+.ai-meta-field-group {
+    margin-bottom: 15px;
+}
+
+.ai-meta-field-group label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.ai-meta-input-wrapper {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.ai-meta-input-wrapper input,
+.ai-meta-input-wrapper textarea {
+    width: 100%;
+    padding-right: 60px;
+}
+
+.char-counter {
+    position: absolute;
+    right: 10px;
+    bottom: 5px;
+    font-size: 11px;
+    color: #666;
+    pointer-events: none;
+}
+
+.ai-meta-actions .spinner {
+    float: none;
+    margin: 4px 10px;
+    visibility: hidden;
+}
+
+.ai-meta-actions .spinner.is-active {
+    visibility: visible;
+}
+
+.ai-status-error {
+    color: #d63638;
+    font-weight: 600;
+}
+
+.ai-status-success {
+    color: #00a32a;
+    font-weight: 600;
+}
+
+/* API Input Group */
+.ai-api-input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ai-api-input-group input[type="password"],
+.ai-api-input-group input[type="text"] {
+    flex: 1;
+    max-width: 400px;
+}
+
+.toggle-password {
+    min-width: 60px;
+}
+
+.groq-test-spinner {
+    float: none !important;
+    margin: 0 !important;
+}
+
+#groq-test-results {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.test-success {
+    color: #00a32a;
+}
+
+.test-error {
+    color: #d63638;
+}
+
+/* Animations */
+@keyframes ai-fade-in {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#ai-meta-status-msg {
+    animation: ai-fade-in 0.3s ease-out;
+}
